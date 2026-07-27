@@ -72,7 +72,8 @@
 			"Keyboard",
 			"3DShape",
 			"3DShape2",
-			"3DShape3"
+			"3DShape3",
+			"Sprite"
 		],
 		"subfolders": []
 	},

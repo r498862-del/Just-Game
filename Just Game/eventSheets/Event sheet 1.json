@@ -28,7 +28,7 @@
 				{
 					"id": "on-key-pressed",
 					"objectClass": "Keyboard",
-					"sid": 519543318993885,
+					"sid": 286243059775891,
 					"parameters": {
 						"key": 37
 					}
@@ -52,7 +52,7 @@
 				{
 					"id": "on-key-pressed",
 					"objectClass": "Keyboard",
-					"sid": 741962195522368,
+					"sid": 550951977977736,
 					"parameters": {
 						"key": 39
 					}
